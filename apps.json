@@ -1,0 +1,13 @@
+{
+  "v": 1,
+  "apps": [
+    {
+      "id": "ghant",
+      "name": "Ghant",
+      "tagline": "Trick-taking card game · play with friends",
+      "icon": "https://iybmsb.com/apps/ghant.png",
+      "ios": { "bundleId": "com.asifbaksh.ghant", "url": "https://apps.apple.com/app/id6808117781" },
+      "android": { "package": "com.asifbaksh.ghant", "url": "https://play.google.com/store/apps/details?id=com.asifbaksh.ghant" }
+    }
+  ]
+}
